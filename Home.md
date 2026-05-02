@@ -17,6 +17,8 @@ Under the current leadership of our **Club President - Sadeesha Perera and his w
 
 The Mozilla Campus Club of SLIIT falls under Category B (Clubs and Societies affiliated with a faculty and based on a specific specialization or vocation) as recognized by SLIIT. The club is primarily affiliated with the **Faculty of Computing.** [[2]](#references)
 
+In addition to that, Mozilla Campus Club of SLIIT is also governed under the constitution of the SLIIT FOSS Community
+
 
 ### References
 
