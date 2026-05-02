@@ -1,5 +1,3 @@
-# The Executive Committee
-
 The Executive Committee (ExCo) is the official governing student body of the Mozilla Campus Club of SLIIT, recognized by the university. According to the constitution, the club is allowed to have 10 office bearers.
 
 |    | Office bearer            | Name                  | Email                  |
