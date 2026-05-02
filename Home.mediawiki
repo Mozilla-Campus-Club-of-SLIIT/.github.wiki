@@ -1,0 +1,112 @@
+{{Infobox organization
+| name        = Mozilla Campus Club of SLIIT
+| image       = mozilla-logo.png
+| caption     = Building the Open Web
+| founded     = 2019
+| location    = SLIIT, Malabe, Sri Lanka
+| members     = 50+
+| website     = https://github.com/Mozilla-Campus-Club-of-SLIIT
+}}
+
+= Mozilla Campus Club of SLIIT =
+
+Welcome to the official wiki of the '''Mozilla Campus Club of SLIIT'''. 
+We are a student-led community passionate about [[Open Source|open source]], 
+privacy, and the open web.
+
+== About Us ==
+
+The Mozilla Campus Club of SLIIT is part of the global 
+[https://community.mozilla.org Mozilla Community]. We run workshops, 
+hackathons, and open source contribution drives throughout the year.
+
+=== Our Mission ===
+
+* Promote open source culture at SLIIT
+* Build projects that matter
+* Connect students with the global Mozilla community
+
+== Projects ==
+
+{| class="wikitable sortable"
+|-
+! Project !! Status !! Lead !! Year
+|-
+| Open Web Hackathon || {{Done}} || John Doe || 2024
+|-
+| Privacy Workshop Series || {{In progress}} || Jane Doe || 2025
+|-
+| Firefox Extension Build || {{Planned}} || TBD || 2025
+|}
+
+== Events ==
+
+=== Upcoming ===
+
+{{Notice|Check back regularly for upcoming events!}}
+
+=== Past Events ===
+
+* '''2024 Hacktoberfest''' — 30 participants, 120 pull requests merged
+* '''2024 Open Source Day''' — Workshop on contributing to Firefox
+
+== Resources ==
+
+=== Learning ===
+
+# [https://developer.mozilla.org MDN Web Docs] — Best web development reference
+# [https://opensource.guide Open Source Guide] — How to contribute to open source
+# [https://wiki.mozilla.org Mozilla Wiki] — Official Mozilla community wiki
+
+=== Tools We Use ===
+
+* '''Communication:''' Discord, Matrix
+* '''Code:''' GitHub
+* '''Design:''' Figma
+
+== Financial Statements ==
+
+{| class="wikitable"
+|-
+! Date !! Description !! Income !! Expense !! Balance
+|-
+| 2025-01-10 || Membership Fees || LKR 5,000 || — || LKR 5,000
+|-
+| 2025-02-05 || Workshop Expenses || — || LKR 2,000 || LKR 3,000
+|-
+| 2025-03-15 || Sponsorship || LKR 10,000 || — || LKR 13,000
+|}
+
+== Members ==
+
+=== Leadership Team ===
+
+{| class="wikitable"
+|-
+! Name !! Role !! Contact
+|-
+| John Doe || President || john@sliit.lk
+|-
+| Jane Doe || Vice President || jane@sliit.lk
+|-
+| Bob Smith || Secretary || bob@sliit.lk
+|}
+
+== How to Join ==
+
+{{Info|Membership is open to all SLIIT students!}}
+
+# Fill out the [https://forms.google.com membership form]
+# Join our [https://discord.gg Discord server]
+# Attend your first meeting — details posted on Discord
+# Get involved in a project or event
+
+== Contact ==
+
+* '''Email:''' mozilla@sliit.lk
+* '''Discord:''' discord.gg/mozillasliit
+* '''GitHub:''' [https://github.com/Mozilla-Campus-Club-of-SLIIT Mozilla Campus Club of SLIIT]
+
+[[Category:Student Clubs]]
+[[Category:Mozilla]]
+[[Category:SLIIT]]
